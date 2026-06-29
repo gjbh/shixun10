@@ -1,0 +1,62 @@
+/* 全局变量与重置 */
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #6b7280;
+    --bg-color: #ffffff;
+    --text-color: #1f2937;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: var(--bg-color); 
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* 容器与布局 */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.navbar { padding: 20px 0; border-bottom: 1px solid #eee; }
+.nav-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.brand { text-decoration: none; color: var(--text-color); font-size: 1.1rem; font-weight: 700; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { text-decoration: none; color: var(--text-color); font-weight: 500; transition: color 0.2s; }
+.nav-links a:hover { color: var(--primary-color); }
+
+/* Hero 区域 */
+.hero { padding: 80px 0; }
+.hero-grid { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.hero-copy { max-width: 540px; }
+.hero-copy h2 { font-size: 2.5rem; margin-bottom: 16px; }
+.hero-copy p { font-size: 1.1rem; color: #4b5563; }
+.hero-figure { width: 100%; max-width: 420px; }
+.hero-img { width: 100%; display: block; border-radius: 24px; box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08); }
+.btn { 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 32px; 
+    background: var(--primary-color); color: #fff; 
+    border: none; border-radius: 8px; cursor: pointer; font-size: 1rem;
+    transition: opacity 0.3s, transform 0.2s;
+    text-decoration: none;
+}
+.btn:hover { opacity: 0.9; transform: translateY(-1px); }
+.btn.secondary { background: var(--secondary-color); }
+.btn-group { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+/* 通用区块 */
+.section { padding: 60px 0; background: #f9fafb; }
+.section:nth-of-type(2) { background: #ffffff; }
+.section h3 { font-size: 2rem; margin-bottom: 16px; }
+.section p { color: #4b5563; max-width: 760px; line-height: 1.8; }
+footer { padding: 24px 0; text-align: center; color: #6b7280; }
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+    .hero-grid { flex-direction: column-reverse; text-align: center; }
+    .hero-copy { width: 100%; }
+    .hero-copy h2 { font-size: 2rem; }
+    .nav-inner { flex-direction: column; align-items: flex-start; }
+    .nav-links { flex-wrap: wrap; gap: 12px; }
+}

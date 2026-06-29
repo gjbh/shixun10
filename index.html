@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页 | GitHub Pages 实训</title>
+    <meta name="description" content="这是一个基于 GitHub Pages 部署的静态网页实训项目">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar" aria-label="主导航">
+        <div class="container nav-inner">
+            <a class="brand" href="#home">我的个人主页</a>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <h2>欢迎来到我的网站</h2>
+                <p>这是成功部署的第一个项目 🎉</p>
+                <div class="btn-group">
+                    <button id="themeBtn" class="btn">切换按钮颜色</button>
+                    <a href="#about" class="btn secondary">了解更多</a>
+                </div>
+            </div>
+            <div class="hero-figure">
+                <img class="hero-img" src="./images/profile.svg" alt="网站示意图">
+            </div>
+        </div>
+    </main>
+
+    <!-- 关于区域 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h3>关于本项目</h3>
+            <p>本项目演示了从本地开发到云端部署的完整流程，包含响应式布局与基础 JS 交互。</p>
+            <p>请在不同屏幕宽度下滚动查看，确保导航、按钮、锚点链接以及页面展示效果正常。</p>
+        </div>
+    </section>
+    <section id="contact" class="section">
+        <div class="container">
+            <h3>联系我</h3>
+            <p>如有问题，请发送邮件或访问我的 GitHub。</p>
+            <div class="btn-group">
+                <a href="mailto:hello@example.com" class="btn secondary">发送邮件</a>
+                <a href="https://github.com" class="btn secondary" target="_blank" rel="noopener">访问 GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MySite. Built with ❤️ for Training.</p>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
